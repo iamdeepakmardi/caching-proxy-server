@@ -34,7 +34,7 @@ The proxy is built using Go's standard library (`net/http`), emphasizing simplic
 
 ### 1. Installation
 ```bash
-git clone https://github.com/belikedeep/caching-proxy-server.git
+git clone https://github.com/iamdeepakmardi/caching-proxy-server.git
 cd caching-proxy-server
 go build -o caching-proxy
 ```
